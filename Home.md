@@ -1,0 +1,1 @@
+Wiki für die Infotafel!
