@@ -18,7 +18,8 @@ Unser Projekt nutzt mehrere wichtige Abhängigkeiten, um Funktionalität, Design
 - **Embla Carousel React** (`^8.3.0`) & **Keen Slider** (`^6.8.6`): Bibliotheken für responsive Karussells und Slider.  
 
 ## HTML-Verarbeitung
-- **Cheerio** (`^1.0.0`): Eine schnelle und flexible Bibliothek für serverseitiges HTML-Parsing und -Manipulation.  
+- **Cheerio** (`^1.0.0`): Eine schnelle und flexible Bibliothek für serverseitiges HTML-Parsing und -Manipulation.
+- **Xlsx** (`^0.18.5`): Eine Bibliothek um relevante Daten (in diesem Fall der Stundenplan) als XLSX-Datei bereitzustellen zum Download
 
 ## Entwicklungswerkzeuge
 - **Concurrently** (`^9.0.0`): Zum gleichzeitigen Ausführen mehrerer Befehle während der Entwicklung.  
